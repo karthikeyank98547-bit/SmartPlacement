@@ -1,0 +1,28 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: smartplacement-analytics
+  datasource:
+    url: ${MYSQL_URL:jdbc:mysql://localhost:3306/smartplacement?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC}
+    username: ${MYSQL_USERNAME:smartplacement_user}
+    password: ${MYSQL_PASSWORD:change_me_in_env}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+        format_sql: true
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:replace-with-256-bit-secret-key-in-environment}
+    expiration-ms: 43200000

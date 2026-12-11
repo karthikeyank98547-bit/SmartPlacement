@@ -1,0 +1,6 @@
+{
+  "name": "SmartPlacement — Live Placement Analytics Dashboard",
+  "description": "Intelligent Campus Recruitment Management & Live Placement Analytics Platform with real-time SQL analytics, interactive charts, and recruitment workflow management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
